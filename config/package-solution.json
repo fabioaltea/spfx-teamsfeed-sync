@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-teamsfeed-sync-client-side-solution",
+    "id": "66c7928e-abc4-4734-8e66-e3d00349b1d7",
+    "version": "1.0.0.2",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    
+"webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "ChannelMessage.Send"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "ChannelMessage.Read.All"
+      }
+    ],
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-teamsfeed-sync"
+      },
+      "longDescription": {
+        "default": "spfx-teamsfeed-sync"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-teamsfeed-sync Feature",
+        "description": "The feature that activates elements of the spfx-teamsfeed-sync solution.",
+        "id": "27d8a752-b6d0-4ed3-b73b-dabcf554f69d",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+
+  "paths": {
+    "zippedPackage": "solution/spfx-teamsfeed-sync.sppkg"
+  }
+}

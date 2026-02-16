@@ -1,0 +1,12 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.teamsFeed {
+  min-height: 100vh;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+    background-color: transparent;
+  }
+}

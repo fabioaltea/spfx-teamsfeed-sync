@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "packageManager": "pnpm",
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "spfx-teamsfeed-sync",
+    "libraryId": "66c7928e-abc4-4734-8e66-e3d00349b1d7",
+    "environment": "spo",
+    "solutionName": "spfx-teamsfeed-sync",
+    "solutionShortDescription": "spfx-teamsfeed-sync description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

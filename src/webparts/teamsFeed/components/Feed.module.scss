@@ -1,0 +1,42 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.feed {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 16px;
+
+  .postsContainer {
+    .emptyState {
+      background: white;
+      border-radius: 8px;
+      padding: 48px 24px;
+      text-align: center;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.1);
+
+      .emptyIcon {
+        font-size: 64px;
+        margin-bottom: 16px;
+        opacity: 0.5;
+      }
+
+      h3 {
+        font-size: 20px;
+        font-weight: 600;
+        color: "[theme:bodyText, default: #323130]";
+        margin: 0 0 8px 0;
+      }
+
+      p {
+        font-size: 14px;
+        color: "[theme:bodySubtext, default: #666666]";
+        margin: 0;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .feed {
+    padding: 16px 8px;
+  }
+}

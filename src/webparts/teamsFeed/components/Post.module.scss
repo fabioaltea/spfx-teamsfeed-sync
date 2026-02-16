@@ -1,0 +1,205 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.post {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+  animation: fadeInUp 0.3s ease-out;
+
+  .postHeader {
+    padding: 16px 16px 12px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    .postMeta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .timestamp {
+        font-size: 12px;
+        color: "[theme:bodySubtext, default: #666666]";
+      }
+
+      .moreButton {
+        color: "[theme:bodySubtext, default: #666666]";
+        
+        &:hover {
+          background-color: rgba(0, 0, 0, 0.05);
+        }
+      }
+    }
+  }
+
+  .postContent {
+    padding: 0 16px 12px;
+
+    .postText {
+      font-size: 14px;
+      line-height: 1.5;
+      color: "[theme:bodyText, default: #323130]";
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      margin-bottom: 12px;
+
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        margin: 8px 0;
+      }
+
+      a {
+        color: "[theme:themePrimary, default: #0078d4]";
+        text-decoration: underline;
+      }
+    }
+
+    .postImage {
+      border-radius: 8px;
+      overflow: hidden;
+      max-height: 500px;
+      margin-top: 12px;
+
+      img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        display: block;
+      }
+    }
+  }
+
+  .commentsSection {
+    padding: 12px 16px 16px;
+    border-top: 1px solid #edebe9;
+  }
+
+  .commentsList {
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .commentItem {
+    background: "[theme:neutralLighter, default: #f3f2f1]";
+    border-radius: 16px;
+    padding: 10px 14px;
+    text-align: left;
+  }
+
+  .commentAuthor {
+    font-size: 12px;
+    font-weight: 600;
+    color: "[theme:bodyText, default: #323130]";
+    margin-bottom: 4px;
+  }
+
+  .commentContent {
+    font-size: 13px;
+    color: "[theme:bodyText, default: #323130]";
+    white-space: pre-wrap;
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+      margin: 8px 0;
+    }
+
+    a {
+      color: "[theme:themePrimary, default: #0078d4]";
+      text-decoration: underline;
+    }
+  }
+
+  .commentMeta {
+    font-size: 11px;
+    color: "[theme:bodySubtext, default: #666666]";
+    margin-top: 6px;
+  }
+
+  .commentComposer {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    justify-content: flex-start;
+    background: white;
+    border: 1px solid "[theme:neutralLight, default: #edebe9]";
+    border-radius: 16px;
+    padding: 8px 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    
+    &:focus-within {
+      border-color: "[theme:themePrimary, default: #0078d4]";
+      box-shadow: 0 0 0 2px "[theme:themeLighterAlt, default: rgba(0, 120, 212, 0.1)]";
+    }
+  }
+
+  .commentInput {
+    flex: 1;
+    
+    :global(.ms-TextField-fieldGroup) {
+      border: none;
+      border-radius: 16px;
+      background: transparent;
+      min-height: 36px;
+      
+      &::after {
+        border: none;
+      }
+    }
+    
+    :global(.ms-TextField-field) {
+      padding: 8px 0;
+      font-size: 14px;
+      background: transparent;
+      resize: none;
+      
+      &::placeholder {
+        color: "[theme:bodySubtext, default: #666666]";
+      }
+    }
+  }
+
+  .commentSend {
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%;
+    padding: 0;
+    color: "[theme:themePrimary, default: #0078d4]";
+    
+    &:hover {
+      background-color: "[theme:themeLighterAlt, default: rgba(0, 120, 212, 0.1)]";
+    }
+    
+    &:disabled {
+      color: "[theme:neutralTertiary, default: #c8c6c4]";
+    }
+    
+    i {
+      font-size: 16px;
+    }
+    
+    :global(.ms-Button-label) {
+      display: none;
+    }
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

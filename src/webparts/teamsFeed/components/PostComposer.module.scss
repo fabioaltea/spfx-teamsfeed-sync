@@ -1,0 +1,153 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.postComposer {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+
+  .composerHeader {
+    margin-bottom: 12px;
+  }
+
+  .composerBody {
+    .rtfToolbar {
+      display: flex;
+      align-items: center;
+      padding: 8px 4px;
+      border-bottom: 1px solid #edebe9;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+      gap: 2px;
+
+      .toolbarButton {
+        width: 32px;
+        height: 32px;
+        color: "[theme:bodyText, default: #323130]";
+        border-radius: 6px;
+        
+        &:hover {
+          background-color: rgba(0, 0, 0, 0.05);
+          color: "[theme:themePrimary, default: #0078d4]";
+        }
+
+        i {
+          font-size: 14px;
+        }
+      }
+
+      .toolbarDivider {
+        width: 1px;
+        height: 20px;
+        background-color: #edebe9;
+        margin: 0 4px;
+      }
+    }
+
+    .contentEditor {
+      min-height: 40px;
+      padding: 8px 12px;
+      font-size: 14px;
+      line-height: 1.5;
+      outline: none;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      transition: all 0.2s ease;
+      
+      &:empty::before {
+        content: attr(data-placeholder);
+        color: "[theme:bodySubtext, default: #666666]";
+        font-weight: 500;
+        pointer-events: none;
+      }
+
+      &:focus {
+        border-color: "[theme:themePrimary, default: #0078d4]";
+        background-color: "[theme:neutralLighterAlt, default: #faf9f8]";
+      }
+
+      &.expanded {
+        min-height: 120px;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        margin: 8px 0;
+      }
+
+      a {
+        color: "[theme:themePrimary, default: #0078d4]";
+        text-decoration: underline;
+      }
+
+      ul, ol {
+        margin: 8px 0;
+        padding-left: 24px;
+      }
+    }
+
+    .expandedOptions {
+      animation: slideDown 0.2s ease-out;
+
+      .composerActions {
+        padding-top: 12px;
+        border-top: 1px solid #edebe9;
+        justify-content: flex-end;
+        align-items: center;
+
+        .actionButton {
+          color: "[theme:bodySubtext, default: #666666]";
+          font-weight: 500;
+          border-radius: 8px;
+          height: 38px;
+          min-width: auto;
+          padding: 0 16px;
+
+          &:hover {
+            background-color: rgba(0, 0, 0, 0.05);
+          }
+
+          i {
+            font-size: 16px;
+            margin-right: 6px;
+          }
+        }
+
+        .publishButton {
+          background-color: "[theme:themePrimary, default: #0078d4]";
+          color: white;
+          font-weight: 600;
+
+          &:hover {
+            background-color: "[theme:themeDark, default: #005a9e]";
+          }
+
+          &:disabled {
+            background-color: "[theme:neutralTertiary, default: #c8c6c4]";
+            color: white;
+            opacity: 0.6;
+          }
+
+          i {
+            color: white;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
